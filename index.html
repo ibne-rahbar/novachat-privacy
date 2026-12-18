@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaChat AI Privacy Policy</title>
+<meta name="description" content="How NovaChat AI collects, uses and protects your information.">
+<style>
+  :root {
+    --bg: #F8F8FB; --surface: #FFFFFF; --text: #1B1B23; --muted: #5B5D6B;
+    --border: #DCDCE6; --accent: #4F46E5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0B0D17; --surface: #11131F; --text: #E6E6F0; --muted: #A3A6B8;
+      --border: #2C3044; --accent: #A5B4FC;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .meta { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  a { color: var(--accent); }
+  .summary {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 16px 20px;
+  }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>NovaChat AI Privacy Policy</h1>
+  <p class="meta">Effective December 18, 2026</p>
+
+  <p>This policy explains what information the NovaChat AI mobile app
+  (“NovaChat”, “the app”) collects, how it is used, and the choices you have.
+  NovaChat is developed by Ahmad (“we”, “us”).</p>
+
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>Your messages are sent to Google’s Gemini AI to generate replies.</li>
+      <li>Your chat history is saved in your account so you can come back to it. Photos you attach are not saved.</li>
+      <li>The app shows ads from Google AdMob, which may use your device’s advertising ID.</li>
+      <li>We do not sell your personal information.</li>
+      <li>You can delete individual chats or all chats in the app at any time.</li>
+    </ul>
+  </div>
+
+  <h2>1. Information we collect</h2>
+
+  <h3>Account information</h3>
+  <p>When you continue as a guest, Firebase Authentication creates an anonymous
+  account identifier. If you sign in with Google, we receive your Google account’s
+  name, email address and profile photo URL, which are used to show who is signed
+  in and to keep your chats across devices.</p>
+
+  <h3>Messages and chat history</h3>
+  <p>The text you type or dictate and the AI’s replies are stored in Cloud
+  Firestore under your account, together with the chat title, the assistant style
+  (persona) you chose, and timestamps. This lets you reopen past conversations.</p>
+
+  <h3>Photos</h3>
+  <p>If you attach a photo from your gallery or camera, it is sent to Google’s
+  Gemini AI with your message so the AI can answer questions about it. Photos are
+  not saved in your chat history; restored chats only show that an image was
+  attached.</p>
+
+  <h3>Voice input</h3>
+  <p>When you tap the microphone, your device’s speech recognition service (for
+  example, Google speech services on Android or Apple’s speech recognition on iOS)
+  converts your speech to text. Audio is processed by that service under its own
+  privacy policy; NovaChat receives only the resulting text and does not record or
+  store audio.</p>
+
+  <h3>Advertising data</h3>
+  <p>NovaChat shows ads through Google AdMob. AdMob may collect your device’s
+  advertising ID, IP address, approximate location and information about how you
+  interact with ads, to show and measure ads and, where permitted, personalize
+  them. Where required by law (for example in the EEA and UK), the app asks for
+  your consent first, and you can change your choice later under
+  <em>Privacy settings</em> in the app menu.</p>
+
+  <h3>App security and configuration</h3>
+  <p>Firebase App Check verifies that requests come from the genuine app (using
+  Google Play Integrity on Android and App Attest/DeviceCheck on iOS). Firebase
+  Remote Config downloads app settings such as which AI model to use. These
+  services process device and app instance identifiers.</p>
+
+  <h3>Settings stored on your device</h3>
+  <p>Your language, theme and onboarding status are stored only on your device.</p>
+
+  <h2>2. How your messages are processed by AI</h2>
+  <p>To generate replies, your messages, the earlier messages in the same chat,
+  any attached photo and your selected language are sent to Google’s Gemini API
+  through Firebase AI Logic. Google processes this content under the
+  <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>.
+  Depending on the service tier used, Google may use submitted content to provide
+  and improve its products, and human reviewers may read it. <strong>Do not share
+  sensitive personal information</strong> (such as passwords, health or financial
+  details) in your chats.</p>
+  <p>AI replies can be inaccurate. Check important information before relying on it.</p>
+
+  <h2>3. How we use information</h2>
+  <ul>
+    <li>To provide the chat service, generate AI replies and save your history.</li>
+    <li>To keep you signed in and sync chats when you use a Google account.</li>
+    <li>To show ads that keep the app free, and to offer the optional ad-free reward.</li>
+    <li>To protect the app and its backend from abuse.</li>
+    <li>To diagnose problems and improve reliability.</li>
+  </ul>
+
+  <h2>4. Service providers</h2>
+  <p>We rely on these providers, which process data on our behalf or under their own terms:</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Provider</th><th>Purpose</th><th>Policy</th></tr>
+    <tr><td>Google Firebase (Authentication, Cloud Firestore, App Check, Remote Config, AI Logic)</td>
+        <td>Accounts, chat storage, security, configuration, AI requests</td>
+        <td><a href="https://firebase.google.com/support/privacy">Firebase privacy</a></td></tr>
+    <tr><td>Google Gemini API</td><td>Generating AI replies</td>
+        <td><a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a></td></tr>
+    <tr><td>Google AdMob</td><td>Advertising</td>
+        <td><a href="https://policies.google.com/technologies/ads">How Google uses data in ads</a></td></tr>
+    <tr><td>Google Sign-In</td><td>Optional sign-in</td>
+        <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+  </table>
+  </div>
+  <p>We do not sell your personal information, and we do not share it except with
+  these providers, when required by law, or to protect the rights and safety of
+  users and the app.</p>
+
+  <h2>5. Data retention and deletion</h2>
+  <ul>
+    <li><strong>Chats</strong> are kept until you delete them. You can delete a chat
+    from the chat list, or delete everything with <em>Clear all chats</em> in the menu.</li>
+    <li><strong>Guest accounts:</strong> if you sign out of a guest account, you lose
+    access to its chats permanently.</li>
+    <li id="delete-account"><strong>Account deletion:</strong> open the app menu and
+    tap <em>Delete account</em>. This immediately and permanently deletes your account
+    and all your chats. Google account users are asked to confirm with Google first.
+    If you can no longer use the app, email us at
+    <a href="mailto:info.ahmad.envision@gmail.com">info.ahmad.envision@gmail.com</a> from the address linked to your
+    Google account and we will delete your account and data within 30 days.</li>
+    <li>Content sent to the Gemini API and data collected by AdMob are retained by
+    Google under its own policies.</li>
+  </ul>
+
+  <h2>6. Security</h2>
+  <p>Data is encrypted in transit. Chat history is protected by Firebase Security
+  Rules so that only your signed-in account can read or change it. No method of
+  storage or transmission is completely secure, but we work to protect your
+  information.</p>
+
+  <h2>7. Children</h2>
+  <p>NovaChat is not directed to children under 13 (or the minimum age in your
+  country), and we do not knowingly collect their personal information. If you
+  believe a child has provided us information, contact us and we will delete it.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live, you may have rights to access, correct, delete or
+  export your personal information, or to object to or restrict its processing. To
+  exercise them, contact us at the address below. You can also reset your
+  advertising ID or opt out of personalized ads in your device settings.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>We may update this policy. We will change the effective date above and, for
+  significant changes, notify you in the app.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions or requests: <a href="mailto:info.ahmad.envision@gmail.com">info.ahmad.envision@gmail.com</a></p>
+</main>
+</body>
+</html>
